@@ -3,6 +3,7 @@
 
             **Public Video Source:** https://www.youtube.com/watch?v=MAm0RLQpYas
 
+**Live Hosted Project:** https://colab.research.google.com/drive/1WqaGIisGGqLOVvG3Jzcv4nfSI5fZUgZP?usp=sharing
 
 # Multi-Object Detection & Persistent ID Tracking
 
